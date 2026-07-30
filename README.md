@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Narinthon 👋
 
-<!--
-**fournarin/fournarin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CEDT '69, Chulalongkorn University | AI Infrastructure & Backend Engineering
 
-Here are some ideas to get you started:
+Currently interning at CPF Group, building production RAG systems for 
+manufacturing operations — hybrid retrieval, grounded generation, and 
+on-prem deployment on edge hardware.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Interests:** RAG systems · retrieval architecture · LLM applications · 
+backend infrastructure
+
+**Currently learning:** Computer Networks · Embeddings & Representation Learning
+
+📫 Reach me: [LinkedIn](https://www.linkedin.com/in/narinthon-yangngam/)
+
+---
+🔭 More projects coming soon as I build them out
