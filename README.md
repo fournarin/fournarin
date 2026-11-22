@@ -10,7 +10,7 @@ An on-premise RAG assistant that answers factory engineers' Thai or English ques
 
 **[predictive-maintenance-dispatch](https://github.com/fournarin/predictive-maintenance-dispatch)** · Individual Study, Aug–Nov 2026
 
-Forecasts machine faults from signals, builds work orders only from engineer-approved repair steps with a page citation on every step, and assigns them by technician load with an OR-Tools CP-SAT planner. Built with Claude Code under written rules: 120+ decision records, CI gates, 1,700+ tests, every result reproducible from a script.
+Forecasts machine faults from signals, builds work orders only from engineer-approved repair steps with a page citation on every step, and assigns them by technician load with an OR-Tools CP-SAT planner. Built with Claude Code under written rules: 139 decision records, CI gates, 1,763 tests, every result reproducible from a script.
 
 **[tamra](https://github.com/fournarin/tamra)** · in progress
 
