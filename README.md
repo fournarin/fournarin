@@ -12,12 +12,16 @@ An on-premise RAG assistant that answers factory engineers' Thai or English ques
 
 Forecasts machine faults from signals, builds work orders only from engineer-approved repair steps with a page citation on every step, and assigns them by technician load with an OR-Tools CP-SAT planner. Built with Claude Code under written rules: 139 decision records, CI gates, 1,763 tests, every result reproducible from a script.
 
-**[tamra](https://github.com/fournarin/tamra)** · in progress
+**[SmartDeskLight](https://github.com/E3-Embed/SmartDeskLight)** · Embedded Systems course team project, 2026
 
-A from-scratch rebuild of cited document Q&A on Thai university regulations, with a measured refusal rate. Design records first; the retrieval pipeline is the current phase.
+An ESP32 desk lamp that adjusts light to the task with servo-driven filters and closed-loop lux control. I wrote the FreeRTOS gateway firmware: the control loop, ESP-NOW links to the sensor node, an INA219 power driver, and NETPIE MQTTS with certificate pinning.
+
+**[tamra](https://github.com/fournarin/tamra)** · paused, design phase
+
+A from-scratch rebuild of cited document Q&A on Thai university regulations. Design records, schema and ingestion are in place; it does not answer questions yet.
 
 #### Tools
 
-Python · TypeScript · FastAPI · PostgreSQL / pgvector · Qdrant · Next.js · Docker · CUDA / Jetson · OR-Tools · Claude Code
+Python · TypeScript · C++ · FastAPI · PostgreSQL / pgvector · Qdrant · Next.js · Docker · CUDA / Jetson · ESP32 / FreeRTOS · OR-Tools · Claude Code
 
-📫 [LinkedIn](https://www.linkedin.com/in/narinthon-y/)
+📫 [narinthon.fw@gmail.com](mailto:narinthon.fw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/narinthon-y/)
