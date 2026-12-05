@@ -16,9 +16,9 @@ Forecasts machine faults from signals, builds work orders only from engineer-app
 
 An ESP32 desk lamp that adjusts light to the task with servo-driven filters and closed-loop lux control. I wrote the FreeRTOS gateway firmware: the control loop, ESP-NOW links to the sensor node, an INA219 power driver, and NETPIE MQTTS with certificate pinning.
 
-**[tamra](https://github.com/fournarin/tamra)** · paused, design phase
+**[tamra](https://github.com/fournarin/tamra)** · v1.0.0, Dec 2026
 
-A from-scratch rebuild of cited document Q&A on Thai university regulations. Design records, schema and ingestion are in place; it does not answer questions yet.
+Cited document Q&A on Thai university regulations that abstains when the evidence isn't there, built with Claude Code from design records. Hybrid retrieval, a relevance floor and citation enforcement on a small local model (qwen2.5:3b): 76.3% answer accuracy, 91.4% citation correctness, and 92.5% of must-abstain questions refused.
 
 #### Tools
 
