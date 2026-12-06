@@ -12,6 +12,10 @@ An on-premise RAG assistant that answers factory engineers' Thai or English ques
 
 Forecasts machine faults from signals, builds work orders only from engineer-approved repair steps with a page citation on every step, and assigns them by technician load with an OR-Tools CP-SAT planner. Built with Claude Code under written rules: 139 decision records, CI gates, 1,763 tests, every result reproducible from a script.
 
+**[bkk-cctv-dsde](https://github.com/E3-Embed/bkk-cctv-dsde)** · Data Science & Data Engineering course, 6-person team, Dec 2026 · project lead
+
+Turns 60,000+ Bangkok traffic-camera frames into vehicle counts, statistically tested findings and a bilingual BI dashboard ([live](https://e3-dsde-bi.vercel.app/)). I led the team, built the scraping of 5 external sources (rain, PM2.5, OpenStreetMap, sunrise times, Traffy Fondue reports) behind a cached, retrying client, and integrated every part into one `make pipeline` run guarded by 88 tests. A fine-tuned YOLO26s counts vehicles inside per-camera road regions; findings use permutation tests and K-means, and the report says which questions the data cannot answer.
+
 **[SmartDeskLight](https://github.com/E3-Embed/SmartDeskLight)** · Embedded Systems course team project, 2026
 
 An ESP32 desk lamp that adjusts light to the task with servo-driven filters and closed-loop lux control. I wrote the FreeRTOS gateway firmware: the control loop, ESP-NOW links to the sensor node, an INA219 power driver, and NETPIE MQTTS with certificate pinning.
@@ -22,6 +26,6 @@ Cited document Q&A on Thai university regulations that abstains when the evidenc
 
 #### Tools
 
-Python · TypeScript · C++ · FastAPI · PostgreSQL / pgvector · Qdrant · Next.js · Docker · CUDA / Jetson · ESP32 / FreeRTOS · OR-Tools · Claude Code
+Python · pandas · TypeScript · C++ · FastAPI · PostgreSQL / pgvector · Qdrant · Next.js · YOLO · Docker · CUDA / Jetson · ESP32 / FreeRTOS · OR-Tools · Claude Code
 
 📫 [narinthon.fw@gmail.com](mailto:narinthon.fw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/narinthon-y/)
