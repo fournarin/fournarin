@@ -18,24 +18,15 @@ Second-year Computer Engineering & Digital Technology (CEDT) student at Chulalon
 
 An on-premise RAG assistant that answers factory engineers' Thai or English questions from English-only machine manuals and scanned wiring drawings. Hybrid retrieval (bge-m3 + PostgreSQL full-text, reciprocal-rank fusion, cross-encoder reranking) and an NLI evidence gate that says "not found" instead of guessing, all on one NVIDIA Jetson AGX Orin inside the factory network. Raised answer coverage from 63% to 80% on a 93-question test set and was accepted into production and handed over with runbooks and Thai sign-off forms. *The code belongs to CPF, so it isn't here.*
 
-<a href="https://github.com/E3-Embed/bkk-cctv-dsde"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bkk-cctv-dark.svg">
-  <img src="assets/bkk-cctv-light.svg" width="100%" alt="bkk-cctv-dsde, Data Science and Data Engineering course, 6-person team, project lead. 61,319 Bangkok traffic-camera frames turned into 11,200 camera-hours of vehicle counts.">
-</picture></a>
+<a href="https://github.com/E3-Embed/bkk-cctv-dsde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bkk-cctv-dark.svg"><img src="assets/bkk-cctv-light.svg" width="100%" alt="bkk-cctv-dsde, Data Science and Data Engineering course, 6-person team, project lead. 61,319 Bangkok traffic-camera frames turned into 11,200 camera-hours of vehicle counts."></picture></a>
 
 Turns 61,319 Bangkok traffic-camera frames into 11,200 camera-hours of vehicle counts, statistically tested findings and a Thai/English BI dashboard ([live](https://e3-dsde-bi.vercel.app/)). I led the team, built the scraping of 5 outside sources (rain, PM2.5, OpenStreetMap, sunrise times, Traffy Fondue reports) behind a cached, retrying client, and wired every part into one `make pipeline` run guarded by 88 tests, including a check that the numbers on the dashboard match pandas. The report also says which questions the data can't answer.
 
-<a href="https://github.com/fournarin/predictive-maintenance-dispatch"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pm-dispatch-dark.svg">
-  <img src="assets/pm-dispatch-light.svg" width="100%" alt="predictive-maintenance-dispatch, Individual Study, August to November 2026. Forecast error 5.4 minutes against 13.5 for a baseline.">
-</picture></a>
+<a href="https://github.com/fournarin/predictive-maintenance-dispatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pm-dispatch-dark.svg"><img src="assets/pm-dispatch-light.svg" width="100%" alt="predictive-maintenance-dispatch, Individual Study, August to November 2026. Forecast error 5.4 minutes against 13.5 for a baseline."></picture></a>
 
 Forecasts when a machine will cross its alarm threshold (mean error 5.4 min vs 13.5 for a baseline), builds work orders only from engineer-approved repair steps, and assigns them to technicians by workload with an OR-Tools CP-SAT planner. I tested whether the planner was worth it over 7,800 simulated shifts: at full staffing it wasn't, short-handed it was, so it shipped. Built with Claude Code under written rules: 139 decision records, CI gates, 1,763 tests.
 
-<a href="https://github.com/fournarin/tamra"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tamra-dark.svg">
-  <img src="assets/tamra-light.svg" width="100%" alt="tamra, v1.0.0, December 2026. 76.3% answer accuracy, 91.4% citation correctness, 92.5% of must-abstain questions refused.">
-</picture></a>
+<a href="https://github.com/fournarin/tamra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tamra-dark.svg"><img src="assets/tamra-light.svg" width="100%" alt="tamra, v1.0.0, December 2026. 76.3% answer accuracy, 91.4% citation correctness, 92.5% of must-abstain questions refused."></picture></a>
 
 Cited Q&A on Thai university regulations that abstains when the evidence isn't there. Hybrid retrieval, a relevance floor and citation enforcement on a small local model (qwen2.5:3b): 76.3% answer accuracy, 91.4% citation correctness, and 92.5% of must-abstain questions refused.
 
@@ -56,9 +47,6 @@ Cited Q&A on Thai university regulations that abstains when the evidence isn't t
   <img src="assets/stack-light.svg" width="100%" alt="Data: Python, SQL, pandas, PostgreSQL. AI and retrieval: pgvector, Qdrant, YOLO, Claude Code. Automation and apps: n8n, Google Apps Script, FastAPI, Next.js, TypeScript. Systems: Docker, CUDA on Jetson, C++, OR-Tools.">
 </picture>
 
-<a href="https://github.com/fournarin/fournarin/actions/workflows/stats.yml"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="Live numbers: stars on my repos, npm downloads in the last 30 days, and my most recent push">
-</picture></a>
+<a href="https://github.com/fournarin/fournarin/actions/workflows/stats.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="Live numbers: stars on my repos, npm downloads in the last 30 days, and my most recent push"></picture></a>
 
 <p><sub>The graphics here are plain SVG, drawn by a small Python script in this repo (<code>scripts/</code>). The numbers strip refreshes every morning from the GitHub and npm APIs.</sub></p>
