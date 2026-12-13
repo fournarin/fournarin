@@ -1,0 +1,39 @@
+name: refresh stats
+
+on:
+  schedule:
+    - cron: "17 23 * * *" # 06:17 Bangkok
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/stats.py
+      - scripts/svgkit.py
+      - .github/workflows/stats.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools brotli
+      - run: python scripts/stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: commit if changed
+        run: |
+          git add assets/stats.json assets/stats-light.svg assets/stats-dark.svg
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh stats"
+          git push
