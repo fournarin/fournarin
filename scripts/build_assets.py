@@ -12,15 +12,16 @@ W = 840
 
 # ----------------------------------------------------------------- header
 TYPED = [
+    "agents that say why a truck will miss its cut-off",
     "RAG that says “not found” instead of guessing",
-    "SQL, pipelines and dashboards from messy data",
-    "agents and automations people use every day",
+    "SQL and dbt models from messy operations data",
+    "staff plans with CP-SAT, checked against a baseline",
 ]
 
 
 def typing_lines(x, y, t, size=14.5):
     n = len(TYPED)
-    T = 16.5
+    T = 5.5 * n
     win = T / n
     typ, hold, erase = 1.9, 2.6, 0.7
     out, css = [], []
@@ -157,6 +158,68 @@ def bar_metric(t, x, y, label, old, new, old_lab, new_lab, width=400):
 
 GROW = ("@keyframes grow{0%{transform:scaleX(.79)}35%,100%{transform:scaleX(1)}}"
         ".grow{transform-box:fill-box;transform-origin:left;animation:grow 4s cubic-bezier(.2,.8,.2,1) infinite alternate}")
+
+
+def sortdesk(t, mode):
+    body = [card(W, CARD_H, t)]
+    x = 32
+    stats = [("89.0%", "on time, CP-SAT plan", ""),
+             ("165/212", "late-truck causes right", ""),
+             ("32/34", "evals, all 3 trials", "")]
+    m = [text(x, 158, "MEASURED, NOT EYEBALLED", "m", 10.5, t["faint"], extra=' letter-spacing=".8"')]
+    for i, (num, l1, l2) in enumerate(stats):
+        sx = x + i * 152
+        m.append(text(sx, 186, num, "d", 24, t["clay"] if i == 0 else t["text"]))
+        m.append(text(sx, 201, l1, "m", 9.5, t["muted"]))
+    body.append(card_left(
+        t, "PERSONAL PROJECT · DEC 2026 · LIVE DEMO", "sortdesk",
+        ["Shift-lead desk for a simulated parcel sort center:", "which truck will miss its cut-off, why, who to move."],
+        ["PostgreSQL · dbt", "LangGraph · Gemini", "OR-Tools CP-SAT"], "".join(m)))
+    # right: outbound board, the agent flags one truck, the lead confirms a move
+    X0 = 520
+    rows = [("ขอนแก่น", "21:15", .93), ("นครราชสีมา", "21:30", .86), ("เชียงใหม่", "21:45", .46),
+            ("ลำปาง", "22:00", .71), ("พิษณุโลก", "22:10", .60)]
+    body.append(text(X0, 34, "OUTBOUND", "m", 9.5, t["faint"], extra=' letter-spacing="1"')
+                + text(808, 34, "CUT-OFF · LOADED", "m", 9.5, t["faint"], anchor="end", extra=' letter-spacing="1"'))
+    bx, bw = 652, 140
+    for i, (city, cut, v) in enumerate(rows):
+        y = 50 + i * 24
+        risk = i == 2
+        if risk:
+            body.append(f'<rect x="{X0-8}" y="{y-3}" width="{808-X0+16}" height="22" rx="7" fill="{t["ambersoft"]}" class="risk"/>')
+        col = t["amber"] if risk else t["text"]
+        body.append(text(X0, y + 12.5, city, "th", 12, col)
+                    + text(604, y + 12.5, cut, "m", 11, t["amber"] if risk else t["muted"])
+                    + f'<rect x="{bx}" y="{y+4}" width="{bw}" height="7" rx="3.5" fill="{t["track"]}"/>'
+                    + f'<rect x="{bx}" y="{y+4}" width="{bw*v:.1f}" height="7" rx="3.5" fill="{t["amber"] if risk else t["faint"]}" '
+                    f'class="ld" style="animation-delay:{i*.12:.2f}s"/>'
+                    + f'<circle cx="{bx+bw+10}" cy="{y+7.5}" r="3" fill="{t["amber"] if risk else t["teal"]}"/>')
+    # agent bubble
+    by = 176
+    body.append(
+        f'<g class="msg"><rect x="{X0-8}" y="{by}" width="{808-X0+16}" height="62" rx="12" fill="{t["chip"]}"/>'
+        + text(X0 + 4, by + 19, "เชียงใหม่ 21:45 is at risk", "th", 12, t["text"])
+        + text(X0 + 4, by + 36, "sorter stopped 19:55–20:30 · induct 3 of 6", "m", 9.8, t["muted"])
+        + text(X0 + 4, by + 53, "move 2 people to induct?", "m", 9.8, t["muted"])
+        + f'<g class="b1"><rect x="732" y="{by+40}" width="70" height="18" rx="9" fill="{t["clay"]}"/>'
+        + text(767, by + 52.5, "Confirm", "mb", 9.8, t["card"], anchor="middle") + "</g>"
+        + f'<g class="b2"><rect x="732" y="{by+40}" width="70" height="18" rx="9" fill="{t["tealsoft"]}"/>'
+        + text(767, by + 52.5, "queued ✓", "mb", 9.8, t["teal"], anchor="middle") + "</g></g>")
+    T = 10
+    style = (
+        "@keyframes ld{0%{transform:scaleX(.15)}25%,100%{transform:scaleX(1)}}"
+        f".ld{{transform-box:fill-box;transform-origin:left;animation:ld {T}s cubic-bezier(.2,.8,.2,1) infinite}}"
+        "@keyframes risk{0%,26%{opacity:0}32%,94%{opacity:1}100%{opacity:0}}"
+        f".risk{{opacity:0;animation:risk {T}s infinite}}"
+        "@keyframes msg{0%,36%{opacity:0;transform:translateY(6px)}42%,94%{opacity:1;transform:translateY(0)}100%{opacity:0}}"
+        f".msg{{opacity:0;animation:msg {T}s cubic-bezier(.2,.8,.2,1) infinite}}"
+        "@keyframes b1{0%,68%{opacity:1}70%,100%{opacity:0}}"
+        f".b1{{animation:b1 {T}s infinite}}"
+        "@keyframes b2{0%,69%{opacity:0}71%,100%{opacity:1}}"
+        f".b2{{opacity:0;animation:b2 {T}s infinite}}"
+    )
+    return document(W, CARD_H, "".join(body), style,
+                    "sortdesk: 89.0% of parcels on time with the CP-SAT plan vs 87.7%, 165 of 212 late-truck causes right, 32 of 34 evals in all 3 trials")
 
 
 def neochat(t, mode):
@@ -403,15 +466,15 @@ def terminal():
 
 # ------------------------------------------------------------------- stack
 STACK = [
-    ("DATA", [("python", "Python"), (None, "SQL"), ("pandas", "pandas"), ("postgresql", "PostgreSQL")]),
-    ("AI & RETRIEVAL", [("postgresql", "pgvector"), ("qdrant", "Qdrant"), ("ultralytics", "YOLO"), ("claude", "Claude Code")]),
-    ("AUTOMATION & APPS", [("n8n", "n8n"), ("googleappsscript", "Apps Script"), ("fastapi", "FastAPI"), ("nextdotjs", "Next.js · TypeScript")]),
-    ("SYSTEMS", [("docker", "Docker"), ("nvidia", "CUDA · Jetson"), ("cplusplus", "C++"), ("google", "OR-Tools")]),
+    ("DATA", [("python", "Python"), (None, "SQL"), ("postgresql", "PostgreSQL"), (None, "dbt"), ("pandas", "pandas")]),
+    ("AI & RETRIEVAL", [("langgraph", "LangGraph"), ("googlegemini", "Gemini"), ("postgresql", "pgvector"), ("qdrant", "Qdrant"), ("ultralytics", "YOLO")]),
+    ("AUTOMATION & APPS", [("n8n", "n8n"), ("googleappsscript", "Apps Script"), ("fastapi", "FastAPI"), ("nextdotjs", "Next.js · TypeScript"), ("claude", "Claude Code")]),
+    ("SYSTEMS", [("google", "OR-Tools CP-SAT"), ("docker", "Docker"), ("githubactions", "GitHub Actions"), ("nvidia", "CUDA · Jetson"), ("cplusplus", "C++")]),
 ]
 
 
 def stack(t, mode):
-    H = 200
+    H = 234
     body = [card(W, H, t)]
     colw = (W - 48) / 4
     for c, (head, items) in enumerate(STACK):
@@ -462,6 +525,7 @@ def pill_li(t, mode):
 def main():
     for mode, t in THEMES.items():
         save(f"header-{mode}.svg", header(t, mode))
+        save(f"sortdesk-{mode}.svg", sortdesk(t, mode))
         save(f"neo-chat-{mode}.svg", neochat(t, mode))
         save(f"bkk-cctv-{mode}.svg", bkk(t, mode))
         save(f"pm-dispatch-{mode}.svg", pmd(t, mode))
