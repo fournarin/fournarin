@@ -38,6 +38,7 @@ Cited Q&A on Thai university regulations that abstains when the evidence isn't t
 
 - **[ctx-burn](https://github.com/fournarin/ctx-burn)** · `npx ctx-burn` shows how many tokens Claude Code, Cursor, Codex and other agents load from rule files and MCP servers before your first prompt. Offline, with a GitHub Action that fails CI when the overhead grows.
 - **[claymation](https://github.com/fournarin/claymation)** · an agent skill that turns one sentence into a clay stop-motion scene, page or small game in three.js. On npm. Every clip on the right came from a one-line prompt.
+- **[n8n-honest-rag](https://github.com/fournarin/n8n-honest-rag)** · an n8n RAG template that answers "I don't know" instead of guessing. A relevance floor stops weak matches before the model, and a check after it withholds any answer whose quote or number isn't in the cited document.
 - **[SmartDeskLight](https://github.com/E3-Embed/SmartDeskLight)** · ESP32 desk lamp with closed-loop lux control. I wrote the FreeRTOS gateway firmware and its MQTTS link to a self-hosted EMQX broker.
 
 ### Tools
