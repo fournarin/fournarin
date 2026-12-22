@@ -7,9 +7,13 @@
 <a href="mailto:narinthon.fw@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" height="38" alt="Email narinthon.fw@gmail.com"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/narinthon-y/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" height="38" alt="LinkedIn"></picture></a>&nbsp;<a href="https://www.npmjs.com/~fournarin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/npm-dark.svg"><img src="assets/npm-light.svg" height="38" alt="npm packages"></picture></a>
 </p>
 
-Second-year Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn University. I build AI tools that people in operations use every day, and I measure whether they hold up outside a demo. Looking for a summer 2027 internship doing the same.
+Second-year Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn University. I build AI tools for operations teams, like a shift-lead desk for a parcel sort center and a RAG assistant now in production at a factory, and I measure whether they hold up outside a demo. Looking for a summer 2027 internship doing the same.
 
 ### What I've built
+
+<a href="https://github.com/fournarin/sortdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sortdesk-dark.svg"><img src="assets/sortdesk-light.svg" width="100%" alt="sortdesk, personal project, December 2026, live demo. Shift-lead desk for a simulated parcel sort center. 89.0% of parcels on time with the CP-SAT plan, 165 of 212 late-truck causes right, 32 of 34 evals passed in all 3 trials."></picture></a>
+
+A desk for the shift lead of a simulated parcel sort center (one cross-belt sorter, ~100k parcels a day, twice that on 12.12): live KPIs, an agent that explains in Thai or English why a truck will miss its cut-off, and a staffing planner ([live demo](https://sortdesk.onrender.com)). I simulated 28 days with an answer key, every scan plus 19 injected incidents linked to the parcels they made late, kept in a schema the agent can't read, so its answers can be graded by code. Over 12–14 Dec the CP-SAT plan got 89.0% of parcels onto their truck vs 87.7% with the old rule and 86.3% with no moves, and the agent named the right cause for 165 of 212 late trucks in two held-out weeks. It runs on a read-only database role, any number no tool returned sends the reply back, and a staff move is queued only after the lead confirms. 32 of 34 eval questions pass in all 3 trials, including all 10 prompt injections. *All data is synthetic.*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/neo-chat-dark.svg">
@@ -44,7 +48,7 @@ Cited Q&A on Thai university regulations that abstains when the evidence isn't t
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Data: Python, SQL, pandas, PostgreSQL. AI and retrieval: pgvector, Qdrant, YOLO, Claude Code. Automation and apps: n8n, Google Apps Script, FastAPI, Next.js, TypeScript. Systems: Docker, CUDA on Jetson, C++, OR-Tools.">
+  <img src="assets/stack-light.svg" width="100%" alt="Data: Python, SQL, PostgreSQL, dbt, pandas. AI and retrieval: LangGraph, Gemini, pgvector, Qdrant, YOLO. Automation and apps: n8n, Google Apps Script, FastAPI, Next.js, TypeScript, Claude Code. Systems: OR-Tools CP-SAT, Docker, GitHub Actions, CUDA on Jetson, C++.">
 </picture>
 
 <a href="https://github.com/fournarin/fournarin/actions/workflows/stats.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="Live numbers: stars on my repos, npm downloads in the last 30 days, and my most recent push"></picture></a>
