@@ -1,11 +1,11 @@
 {
-  "stars": 49,
-  "last_repo": "sortdesk",
-  "last_push": "2026-12-17",
+  "stars": 51,
+  "last_repo": "claymation",
+  "last_push": "2026-12-23",
   "npm_packages": [
     "claymation",
     "ctx-burn"
   ],
-  "npm_month": 1914,
-  "updated": "2026-12-22"
+  "npm_month": 1928,
+  "updated": "2026-12-23"
 }
