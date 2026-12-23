@@ -1,4 +1,4 @@
-<img src="assets/v3/header.png" width="100%" alt="Narinthon Yangngam, CEDT at Chulalongkorn University. I build AI for operations, and show the work. Measured against: 93 factory questions (Neo Chat), 61,319 camera frames (Bangkok CCTV), 7,800 simulated shifts and 1,763 tests (predictive maintenance), 92.5% of must-abstain questions refused (tamra). Open to summer 2027 internships in Bangkok or Samut Prakan.">
+<img src="assets/v4/header.png" width="100%" alt="Narinthon Yangngam, CEDT at Chulalongkorn University. Building AI that operations can trust. Measured against: 93 factory questions (Neo Chat), 61,319 camera frames (Bangkok CCTV), 7,800 simulated shifts and 1,763 tests (predictive maintenance), 92.5% of must-abstain questions refused (tamra). Open to summer 2027 internships in Bangkok or Samut Prakan.">
 
 [narinthon.fw@gmail.com](mailto:narinthon.fw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/narinthon-y/) · [npm](https://www.npmjs.com/~fournarin)
 
@@ -22,23 +22,23 @@ A shift-lead desk for a simulated parcel sort center: dbt KPIs, a CP-SAT staffin
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/E3-Embed/bkk-cctv-dsde"><img src="assets/v3/bkk.jpg" width="100%" alt="bkk-cctv-dsde cover: a real night frame from Bangkok camera 395 with YOLO boxes inside the counting zone, a daytime frame from camera 136, and the direction-balance chart. 61,319 frames, 11,200 camera-hours, 88 tests."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/E3-Embed/bkk-cctv-dsde"><img src="assets/v4/bkk.jpg" width="100%" alt="bkk-cctv-dsde cover: a real night frame from Bangkok camera 395 with YOLO boxes inside the counting zone, a daytime frame from camera 136, and the direction-balance chart. 61,319 frames, 11,200 camera-hours, 88 tests."></a><br>
 <b><a href="https://github.com/E3-Embed/bkk-cctv-dsde">bkk-cctv-dsde</a></b> · team of 6, I led it<br>
 Frames from 100 Bangkok city cameras turned into vehicle counts, tested findings and a Thai/English BI dashboard. I did the scraping, the pipeline and the integration.</td>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/predictive-maintenance-dispatch"><img src="assets/v3/pdm.png" width="100%" alt="predictive-maintenance-dispatch cover: the shift lead's work-order board and the technician's phone showing a lockout step. Forecast error 5.4 min against 13.5 for a baseline. 7,800 simulated shifts, 1,763 tests, 139 decision records."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/predictive-maintenance-dispatch"><img src="assets/v4/pdm.png" width="100%" alt="predictive-maintenance-dispatch cover: the shift lead's work-order board and the technician's phone showing a lockout step. Forecast error 5.4 min against 13.5 for a baseline. 7,800 simulated shifts, 1,763 tests, 139 decision records."></a><br>
 <b><a href="https://github.com/fournarin/predictive-maintenance-dispatch">predictive-maintenance-dispatch</a></b> · individual study<br>
 Forecasts when a machine crosses its alarm line, writes the work order only from engineer-approved steps, then a CP-SAT planner assigns it. Over 7,800 simulated shifts the planner wasn't worth it at full staffing and was when short-handed.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/tamra"><img src="assets/v3/tamra.png" width="100%" alt="tamra cover: a real answer citing clause 13 of a university regulation, and a real refusal for a tom yum recipe where the best cosine was 0.142 and the model was not called. 76.3% answer accuracy, 91.4% citations correct, 92.5% must-abstain refused."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/tamra"><img src="assets/v4/tamra.png" width="100%" alt="tamra cover: a real answer citing clause 13 of a university regulation, and a real refusal for a tom yum recipe where the best cosine was 0.142 and the model was not called. 76.3% answer accuracy, 91.4% citations correct, 92.5% must-abstain refused."></a><br>
 <b><a href="https://github.com/fournarin/tamra">tamra</a></b> · v1.0<br>
 Cited Q&amp;A on Thai university regulations with a small local model. If no passage clears the relevance floor, the model is never called.</td>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/ctx-burn"><img src="assets/v3/ctx.png" width="100%" alt="ctx-burn cover: real terminal output of npx ctx-burn showing a turn-0 tax of 35,877 tokens, 17.9% of a 200k window, mostly from MCP servers."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/ctx-burn"><img src="assets/v4/ctx.png" width="100%" alt="ctx-burn cover: real terminal output of npx ctx-burn showing a turn-0 tax of 35,877 tokens, 17.9% of a 200k window, mostly from MCP servers."></a><br>
 <b><a href="https://github.com/fournarin/ctx-burn">ctx-burn</a></b> · on npm<br>
 <code>npx ctx-burn</code> counts the tokens your coding agent loads before you type: rule files and MCP servers. A GitHub Action fails CI when that grows.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/claymation"><img src="assets/v3/clay.jpg" width="100%" alt="claymation cover: four clay scenes, a breakfast table, a frog on a lily pond, a hot-air balloon by a floating island and the word HELLO in clay letters, each with the one-line prompt that made it."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/claymation"><img src="assets/v4/clay.jpg" width="100%" alt="claymation cover: four clay scenes, a breakfast table, a frog on a lily pond, a hot-air balloon by a floating island and the word HELLO in clay letters, each with the one-line prompt that made it."></a><br>
 <b><a href="https://github.com/fournarin/claymation">claymation</a></b> · 40+ stars, on npm<br>
 An agent skill that turns one sentence into a clay stop-motion scene, page or small game in three.js.</td>
 <td width="50%" valign="top"><b>Also</b><br><br>
