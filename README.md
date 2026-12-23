@@ -17,6 +17,8 @@ On-premise RAG for factory engineers who ask in Thai or English about English-on
 
 ## Projects
 
+<a href="https://github.com/fournarin/sortdesk"><img src="assets/v4/sortdesk.jpg" width="100%" alt="sortdesk cover: the shift-lead desk with a 3D view of the sort center, the trucks that will miss their cut-off and the assistant suggesting who to move, plus the phone view. With the plan 89.0% of parcels leave on time, against 87.7% with the old rule and 86.3% with no moves. 162 of 202 late causes right on held-out weeks. All data is synthetic."></a>
+
 **[sortdesk](https://github.com/fournarin/sortdesk)** · [live demo](https://sortdesk.onrender.com)<br>
 A shift-lead desk for a simulated parcel sort center: dbt KPIs, a CP-SAT staffing planner, and a read-only agent that explains in Thai or English why a truck will miss its cut-off. Every answer is graded against a hidden answer key. All data is synthetic.
 
