@@ -1,57 +1,51 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Narinthon Yangngam. AI tools for operations, measured outside the demo. Open to summer 2027 internships in Bangkok or Samut Prakan.">
-</picture>
+<img src="assets/v3/header.png" width="100%" alt="Narinthon Yangngam, CEDT at Chulalongkorn University. I build AI for operations, and show the work. Measured against: 93 factory questions (Neo Chat), 61,319 camera frames (Bangkok CCTV), 7,800 simulated shifts and 1,763 tests (predictive maintenance), 92.5% of must-abstain questions refused (tamra). Open to summer 2027 internships in Bangkok or Samut Prakan.">
 
-<p>
-<a href="mailto:narinthon.fw@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" height="38" alt="Email narinthon.fw@gmail.com"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/narinthon-y/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" height="38" alt="LinkedIn"></picture></a>&nbsp;<a href="https://www.npmjs.com/~fournarin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/npm-dark.svg"><img src="assets/npm-light.svg" height="38" alt="npm packages"></picture></a>
-</p>
+[narinthon.fw@gmail.com](mailto:narinthon.fw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/narinthon-y/) · [npm](https://www.npmjs.com/~fournarin)
 
-Second-year Computer Engineering & Digital Technology (CEDT) student at Chulalongkorn University. I build AI tools for operations teams, like a shift-lead desk for a parcel sort center and a RAG assistant now in production at a factory, and I measure whether they hold up outside a demo. Looking for a summer 2027 internship doing the same.
+I'm a second-year Computer Engineering and Digital Technology student at Chulalongkorn. I build tools for people who run operations: factory engineers, shift leads, analysts. I test them the way they'd get tested at work.
 
-### What I've built
+**How I work**
 
-<a href="https://github.com/fournarin/sortdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sortdesk-dark.svg"><img src="assets/sortdesk-light.svg" width="100%" alt="sortdesk, personal project, December 2026, live demo. Shift-lead desk for a simulated parcel sort center. 89.0% of parcels on time with the CP-SAT plan, 165 of 212 late-truck causes right, 32 of 34 evals passed in all 3 trials."></picture></a>
+- **Answers show where they came from.** Neo Chat and tamra cite the manual page or the clause. When nothing in the documents fits, they say "not found" instead of guessing.
+- **Numbers come from a test set, not a demo.** 93 graded questions for Neo Chat, 7,800 simulated shifts before the maintenance planner shipped, a must-abstain set for tamra.
+- **It ends with the people who use it.** Neo Chat runs on a Jetson inside a CPF factory and was handed over with runbooks and Thai sign-off forms.
 
-A desk for the shift lead of a simulated parcel sort center (one cross-belt sorter, ~100k parcels a day, twice that on 12.12): live KPIs, an agent that explains in Thai or English why a truck will miss its cut-off, and a staffing planner ([live demo](https://sortdesk.onrender.com)). I simulated 28 days with an answer key, every scan plus 19 injected incidents linked to the parcels they made late, kept in a schema the agent can't read, so its answers can be graded by code. Over 12–14 Dec the CP-SAT plan got 89.0% of parcels onto their truck vs 87.7% with the old rule and 86.3% with no moves, and the agent named the right cause for 165 of 212 late trucks in two held-out weeks. It runs on a read-only database role, any number no tool returned sends the reply back, and a staff move is queued only after the lead confirms. 32 of 34 eval questions pass in all 3 trials, including all 10 prompt injections. On the live demo it also answers in a LINE chat. *All data is synthetic.*
+## Work
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/neo-chat-dark.svg">
-  <img src="assets/neo-chat-light.svg" width="100%" alt="Neo Chat, CPF Group, May to July 2026, sole engineer. On-premise RAG for factory engineers. Answer coverage went from 63% to 80% on a 93-question test set.">
-</picture>
+**Neo Chat** · CPF Group · May to Jul 2026 · sole engineer<br>
+On-premise RAG for factory engineers who ask in Thai or English about English-only manuals and scanned wiring drawings. Hybrid retrieval (bge-m3 + PostgreSQL full-text, RRF, cross-encoder) and an NLI gate that says "not found" instead of guessing, all on one NVIDIA Jetson AGX Orin. Answer coverage went from 63% to 80% on a 93-question test set and reranking from 5.7 s to 1.6 s. In production now. The code belongs to CPF, so it isn't here.
 
-An on-premise RAG assistant that answers factory engineers' Thai or English questions from English-only machine manuals and scanned wiring drawings. Hybrid retrieval (bge-m3 + PostgreSQL full-text, reciprocal-rank fusion, cross-encoder reranking) and an NLI evidence gate that says "not found" instead of guessing, all on one NVIDIA Jetson AGX Orin inside the factory network. Raised answer coverage from 63% to 80% on a 93-question test set and was accepted into production and handed over with runbooks and Thai sign-off forms. *The code belongs to CPF, so it isn't here.*
+## Projects
 
-<a href="https://github.com/E3-Embed/bkk-cctv-dsde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bkk-cctv-dark.svg"><img src="assets/bkk-cctv-light.svg" width="100%" alt="bkk-cctv-dsde, Data Science and Data Engineering course, 6-person team, project lead. 61,319 Bangkok traffic-camera frames turned into 11,200 camera-hours of vehicle counts."></picture></a>
+**[sortdesk](https://github.com/fournarin/sortdesk)** · [live demo](https://sortdesk.onrender.com)<br>
+A shift-lead desk for a simulated parcel sort center: dbt KPIs, a CP-SAT staffing planner, and a read-only agent that explains in Thai or English why a truck will miss its cut-off. Every answer is graded against a hidden answer key. All data is synthetic.
 
-Turns 61,319 Bangkok traffic-camera frames into 11,200 camera-hours of vehicle counts, statistically tested findings and a Thai/English BI dashboard ([live](https://e3-dsde-bi.vercel.app/)). I led the team, built the scraping of 5 outside sources (rain, PM2.5, OpenStreetMap, sunrise times, Traffy Fondue reports) behind a cached, retrying client, and wired every part into one `make pipeline` run guarded by 88 tests, including a check that the numbers on the dashboard match pandas. The report also says which questions the data can't answer.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/E3-Embed/bkk-cctv-dsde"><img src="assets/v3/bkk.jpg" width="100%" alt="bkk-cctv-dsde cover: a real night frame from Bangkok camera 395 with YOLO boxes inside the counting zone, a daytime frame from camera 136, and the direction-balance chart. 61,319 frames, 11,200 camera-hours, 88 tests."></a><br>
+<b><a href="https://github.com/E3-Embed/bkk-cctv-dsde">bkk-cctv-dsde</a></b> · team of 6, I led it<br>
+Frames from 100 Bangkok city cameras turned into vehicle counts, tested findings and a Thai/English BI dashboard. I did the scraping, the pipeline and the integration.</td>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/predictive-maintenance-dispatch"><img src="assets/v3/pdm.png" width="100%" alt="predictive-maintenance-dispatch cover: the shift lead's work-order board and the technician's phone showing a lockout step. Forecast error 5.4 min against 13.5 for a baseline. 7,800 simulated shifts, 1,763 tests, 139 decision records."></a><br>
+<b><a href="https://github.com/fournarin/predictive-maintenance-dispatch">predictive-maintenance-dispatch</a></b> · individual study<br>
+Forecasts when a machine crosses its alarm line, writes the work order only from engineer-approved steps, then a CP-SAT planner assigns it. Over 7,800 simulated shifts the planner wasn't worth it at full staffing and was when short-handed.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/tamra"><img src="assets/v3/tamra.png" width="100%" alt="tamra cover: a real answer citing clause 13 of a university regulation, and a real refusal for a tom yum recipe where the best cosine was 0.142 and the model was not called. 76.3% answer accuracy, 91.4% citations correct, 92.5% must-abstain refused."></a><br>
+<b><a href="https://github.com/fournarin/tamra">tamra</a></b> · v1.0<br>
+Cited Q&amp;A on Thai university regulations with a small local model. If no passage clears the relevance floor, the model is never called.</td>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/ctx-burn"><img src="assets/v3/ctx.png" width="100%" alt="ctx-burn cover: real terminal output of npx ctx-burn showing a turn-0 tax of 35,877 tokens, 17.9% of a 200k window, mostly from MCP servers."></a><br>
+<b><a href="https://github.com/fournarin/ctx-burn">ctx-burn</a></b> · on npm<br>
+<code>npx ctx-burn</code> counts the tokens your coding agent loads before you type: rule files and MCP servers. A GitHub Action fails CI when that grows.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/claymation"><img src="assets/v3/clay.jpg" width="100%" alt="claymation cover: four clay scenes, a breakfast table, a frog on a lily pond, a hot-air balloon by a floating island and the word HELLO in clay letters, each with the one-line prompt that made it."></a><br>
+<b><a href="https://github.com/fournarin/claymation">claymation</a></b> · 40+ stars, on npm<br>
+An agent skill that turns one sentence into a clay stop-motion scene, page or small game in three.js.</td>
+<td width="50%" valign="top"><b>Also</b><br><br>
+<b><a href="https://github.com/fournarin/n8n-honest-rag">n8n-honest-rag</a></b> · an n8n RAG template that answers "I don't know" when the documents don't cover it.<br><br>
+<b><a href="https://github.com/E3-Embed/SmartDeskLight">SmartDeskLight</a></b> · ESP32 desk lamp with closed-loop lux control. I wrote the FreeRTOS gateway firmware and its MQTTS link to a self-hosted EMQX broker.<br><br>
+<b>Awards</b> · Top 25, AI Thailand Hackathon 2024 (NECTEC) · Thailand representative, Thailand-Japan ICT Fair 2024</td>
+</tr>
+</table>
 
-<a href="https://github.com/fournarin/predictive-maintenance-dispatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pm-dispatch-dark.svg"><img src="assets/pm-dispatch-light.svg" width="100%" alt="predictive-maintenance-dispatch, Individual Study, August to November 2026. Forecast error 5.4 minutes against 13.5 for a baseline."></picture></a>
-
-Forecasts when a machine will cross its alarm threshold (mean error 5.4 min vs 13.5 for a baseline), builds work orders only from engineer-approved repair steps, and assigns them to technicians by workload with an OR-Tools CP-SAT planner. I tested whether the planner was worth it over 7,800 simulated shifts: at full staffing it wasn't, short-handed it was, so it shipped. Built with Claude Code under written rules: 139 decision records, CI gates, 1,763 tests.
-
-<a href="https://github.com/fournarin/tamra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tamra-dark.svg"><img src="assets/tamra-light.svg" width="100%" alt="tamra, v1.0.0, December 2026. 76.3% answer accuracy, 91.4% citation correctness, 92.5% of must-abstain questions refused."></picture></a>
-
-Cited Q&A on Thai university regulations that abstains when the evidence isn't there. Hybrid retrieval, a relevance floor and citation enforcement on a small local model (qwen2.5:3b): 76.3% answer accuracy, 91.4% citation correctness, and 92.5% of must-abstain questions refused.
-
-### Smaller tools
-
-<p>
-<a href="https://github.com/fournarin/ctx-burn"><img src="assets/ctx-burn.svg" width="49%" alt="npx ctx-burn in a terminal: turn-0 tax of about 23,939 tokens, 12% of a 200k window"></a>&nbsp;<a href="https://github.com/fournarin/claymation"><img src="assets/claymation.webp" width="49%" alt="Clay stop-motion scenes made by the claymation skill from one-sentence prompts"></a>
-</p>
-
-- **[ctx-burn](https://github.com/fournarin/ctx-burn)** · `npx ctx-burn` shows how many tokens Claude Code, Cursor, Codex and other agents load from rule files and MCP servers before your first prompt. Offline, with a GitHub Action that fails CI when the overhead grows.
-- **[claymation](https://github.com/fournarin/claymation)** · an agent skill that turns one sentence into a clay stop-motion scene, page or small game in three.js. On npm. Every clip on the right came from a one-line prompt.
-- **[n8n-honest-rag](https://github.com/fournarin/n8n-honest-rag)** · an n8n RAG template that answers "I don't know" instead of guessing. A relevance floor stops weak matches before the model, and a check after it withholds any answer whose quote or number isn't in the cited document.
-- **[SmartDeskLight](https://github.com/E3-Embed/SmartDeskLight)** · ESP32 desk lamp with closed-loop lux control. I wrote the FreeRTOS gateway firmware and its MQTTS link to a self-hosted EMQX broker.
-
-### Tools
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Data: Python, SQL, PostgreSQL, dbt, pandas. AI and retrieval: LangGraph, Gemini, pgvector, Qdrant, YOLO. Automation and apps: n8n, Google Apps Script, FastAPI, Next.js, TypeScript, Claude Code. Systems: OR-Tools CP-SAT, Docker, GitHub Actions, CUDA on Jetson, C++.">
-</picture>
-
-<a href="https://github.com/fournarin/fournarin/actions/workflows/stats.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="Live numbers: stars on my repos, npm downloads in the last 30 days, and my most recent push"></picture></a>
-
-<p><sub>The graphics here are plain SVG, drawn by a small Python script in this repo (<code>scripts/</code>). The numbers strip refreshes every morning from the GitHub and npm APIs.</sub></p>
+**Tools I use most** · Python · SQL · dbt · PostgreSQL · pandas · LangGraph · pgvector · Qdrant · YOLO · OR-Tools CP-SAT · FastAPI · Next.js · TypeScript · n8n · Apps Script · Docker · GitHub Actions · Jetson / CUDA
