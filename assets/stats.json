@@ -1,11 +1,11 @@
 {
-  "stars": 51,
-  "last_repo": "claymation",
-  "last_push": "2026-12-23",
+  "stars": 52,
+  "last_repo": "predictive-maintenance-dispatch",
+  "last_push": "2026-12-24",
   "npm_packages": [
     "claymation",
     "ctx-burn"
   ],
-  "npm_month": 1928,
-  "updated": "2026-12-23"
+  "npm_month": 1939,
+  "updated": "2026-12-24"
 }
