@@ -1,5 +1,6 @@
-<img src="assets/v4/header.png" width="100%" alt="Narinthon Yangngam, CEDT at Chulalongkorn University. Building AI that operations can trust. Measured against: 93 factory questions (Neo Chat), 61,319 camera frames (Bangkok CCTV), 7,800 simulated shifts and 1,763 tests (predictive maintenance), 92.5% of must-abstain questions refused (tamra). Open to summer 2027 internships in Bangkok or Samut Prakan.">
+<img src="assets/v4/header.jpg" width="100%" alt="Narinthon Yangngam. AI, data, operations. Thin white and mint lines winding across a black banner.">
 
+Open to summer 2027 internships in Bangkok or Samut Prakan.<br>
 [narinthon.fw@gmail.com](mailto:narinthon.fw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/narinthon-y/) · [npm](https://www.npmjs.com/~fournarin)
 
 I'm a second-year Computer Engineering and Digital Technology student at Chulalongkorn. I build tools for people who run operations: factory engineers, shift leads, analysts. I test them the way they'd get tested at work.
