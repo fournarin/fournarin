@@ -1,4 +1,4 @@
-<img src="assets/v5/header.webp" width="100%" alt="Narinthon Yangngam. AI, data, operations. Gold lettering over slowly moving black liquid satin.">
+<img src="assets/v5/banner.webp" width="100%" alt="Narinthon Yangngam. AI, data, operations. Gold lettering over slowly moving black liquid satin.">
 
 Open to summer 2027 internships in Bangkok or Samut Prakan.<br>
 [narinthon.fw@gmail.com](mailto:narinthon.fw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/narinthon-y/) · [npm](https://www.npmjs.com/~fournarin)
