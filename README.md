@@ -1,9 +1,9 @@
-<img src="assets/v5/banner.webp" width="100%" alt="Narinthon Yangngam. AI, data, operations. Gold lettering over slowly moving black liquid satin.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/lana-dark.webp"><img src="assets/v6/lana-light.webp" width="100%" alt="Lana. Black and white clips of Lana Del Rey, cut one after another."></picture>
 
 Open to summer 2027 internships in Bangkok or Samut Prakan.<br>
 [narinthon.fw@gmail.com](mailto:narinthon.fw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/narinthon-y/) · [npm](https://www.npmjs.com/~fournarin)
 
-I'm a second-year Computer Engineering and Digital Technology student at Chulalongkorn. I build tools for people who run operations: factory engineers, shift leads, analysts. I test them the way they'd get tested at work.
+I'm Narinthon Yangngam, a second-year Computer Engineering and Digital Technology student at Chulalongkorn. I build tools for people who run operations: factory engineers, shift leads, analysts. I test them the way they'd get tested at work.
 
 **How I work**
 
