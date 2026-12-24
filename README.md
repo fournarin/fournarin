@@ -18,7 +18,7 @@ On-premise RAG for factory engineers who ask in Thai or English about English-on
 
 ## Projects
 
-<a href="https://github.com/fournarin/sortdesk"><img src="assets/v5/sortdesk.jpg" width="100%" alt="sortdesk cover: the live desk with a 3D view of the sort center, the truck board and the robot assistant with its answer cards, plus the LINE card for trucks at risk. With the plan 89.0% of parcels leave on time, against 86.3% if nobody moves. 162 of 202 late causes right on held-out weeks. The assistant got 37 of 39 questions right in all 3 trials. All data is synthetic."></a>
+<a href="https://github.com/fournarin/sortdesk"><img src="assets/v7/sortdesk.jpg" width="100%" alt="SortDesk: know which trucks won't make it, and who to move. A phone with the real LINE chat, showing one truck at risk, in front of the live desk with its 3D view of the sort center and the truck board. For a simulated parcel sort center: 89.0% of parcels leave on time with its plan, 86.3% without. 162 of 202 late causes named right. 37 of 39 AI answers right in all 3 trials."></a>
 
 **[sortdesk](https://github.com/fournarin/sortdesk)** · [live demo](https://sortdesk.onrender.com)<br>
 An operations desk for the shift lead of a simulated parcel sort center. It names the trucks that will leave parcels behind up to three hours ahead, says why, and plans who to move. Ask it in Thai or English on the page or in a LINE chat that also sends alerts, and the next lead gets a one-page handover. Graded by script against a hidden answer key: 37 of 39 assistant questions right in all 3 trials, all 10 prompt injections refused. All data is synthetic.
