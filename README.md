@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/lana-dark.webp"><img src="assets/v6/lana-light.webp" width="100%" alt="Lana. Black and white clips of Lana Del Rey, cut one after another."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/clips-dark.webp"><img src="assets/v6/clips-light.webp" width="100%" alt="Black and white clips of Lana Del Rey, cut one after another."></picture>
 
 Open to summer 2027 internships in Bangkok or Samut Prakan.<br>
 [narinthon.fw@gmail.com](mailto:narinthon.fw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/narinthon-y/) · [npm](https://www.npmjs.com/~fournarin)
