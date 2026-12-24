@@ -1,4 +1,4 @@
-<img src="assets/v4/header.jpg" width="100%" alt="Narinthon Yangngam. AI, data, operations. Thin white and mint lines winding across a black banner.">
+<img src="assets/v4/header.svg" width="100%" alt="Narinthon Yangngam. AI, data, operations.">
 
 Open to summer 2027 internships in Bangkok or Samut Prakan.<br>
 [narinthon.fw@gmail.com](mailto:narinthon.fw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/narinthon-y/) · [npm](https://www.npmjs.com/~fournarin)
@@ -18,17 +18,17 @@ On-premise RAG for factory engineers who ask in Thai or English about English-on
 
 ## Projects
 
-<a href="https://github.com/fournarin/sortdesk"><img src="assets/v4/sortdesk.jpg" width="100%" alt="sortdesk cover: the shift-lead desk with a 3D view of the sort center, the trucks that will miss their cut-off and the assistant suggesting who to move, plus the phone view. With the plan 89.0% of parcels leave on time, against 87.7% with the old rule and 86.3% with no moves. 162 of 202 late causes right on held-out weeks. All data is synthetic."></a>
+<a href="https://github.com/fournarin/sortdesk"><img src="assets/v4/sortdesk.jpg" width="100%" alt="sortdesk cover: the live desk with a 3D view of the sort center, the truck board and the robot assistant with its answer cards, plus the LINE card for trucks at risk. With the plan 89.0% of parcels leave on time, against 86.3% if nobody moves. 162 of 202 late causes right on held-out weeks. The assistant got 37 of 39 questions right in all 3 trials. All data is synthetic."></a>
 
 **[sortdesk](https://github.com/fournarin/sortdesk)** · [live demo](https://sortdesk.onrender.com)<br>
-A shift-lead desk for a simulated parcel sort center: dbt KPIs, a CP-SAT staffing planner, and a read-only agent that explains in Thai or English why a truck will miss its cut-off. Every answer is graded against a hidden answer key. All data is synthetic.
+An operations desk for the shift lead of a simulated parcel sort center. It names the trucks that will leave parcels behind up to three hours ahead, says why, and plans who to move. Ask it in Thai or English on the page or in a LINE chat that also sends alerts, and the next lead gets a one-page handover. Graded by script against a hidden answer key: 37 of 39 assistant questions right in all 3 trials, all 10 prompt injections refused. All data is synthetic.
 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/E3-Embed/bkk-cctv-dsde"><img src="assets/v4/bkk.jpg" width="100%" alt="bkk-cctv-dsde cover: a real night frame from Bangkok camera 395 with YOLO boxes inside the counting zone, a daytime frame from camera 136, and the direction-balance chart. 61,319 frames, 11,200 camera-hours, 88 tests."></a><br>
 <b><a href="https://github.com/E3-Embed/bkk-cctv-dsde">bkk-cctv-dsde</a></b> · team of 6, I led it<br>
 Frames from 100 Bangkok city cameras turned into vehicle counts, tested findings and a Thai/English BI dashboard. I did the scraping, the pipeline and the integration.</td>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/predictive-maintenance-dispatch"><img src="assets/v4/pdm.png" width="100%" alt="predictive-maintenance-dispatch cover: the shift lead's work-order board and the technician's phone showing a lockout step. Forecast error 5.4 min against 13.5 for a baseline. 7,800 simulated shifts, 1,763 tests, 139 decision records."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/predictive-maintenance-dispatch"><img src="assets/v4/pdm.png" width="100%" alt="predictive-maintenance-dispatch cover: the shift lead's work-order board and the technician's phone showing a lockout step. Forecast error 5.4 min against 13.5 for a baseline. 7,800 simulated shifts, 1,763 tests, 141 decision records."></a><br>
 <b><a href="https://github.com/fournarin/predictive-maintenance-dispatch">predictive-maintenance-dispatch</a></b> · individual study<br>
 Forecasts when a machine crosses its alarm line, writes the work order only from engineer-approved steps, then a CP-SAT planner assigns it. Over 7,800 simulated shifts the planner wasn't worth it at full staffing and was when short-handed.</td>
 </tr>
