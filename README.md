@@ -33,15 +33,15 @@ A 3D map of one week of traffic, counted from 60,000 camera pictures. Pick a pla
 Forecasts when a machine crosses its alarm line, writes the work order only from engineer-approved steps, then a CP-SAT planner assigns it. Over 7,800 simulated shifts the planner wasn't worth it at full staffing and was when short-handed.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/tamra"><img src="assets/v5/tamra.jpg" width="100%" alt="tamra cover: a real answer citing clause 13 of a university regulation, and a real refusal for a tom yum recipe where the best cosine was 0.142 and the model was not called. 76.3% answer accuracy, 91.4% citations correct, 92.5% must-abstain refused."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/tamra"><img src="assets/v7/tamra.jpg" width="100%" alt="A page of a Thai university regulation with clause 13 highlighted in yellow, under the words: No clause, no answer."></a><br>
 <b><a href="https://github.com/fournarin/tamra">tamra</a></b> · v1.0<br>
 Cited Q&amp;A on Thai university regulations with a small local model. If no passage clears the relevance floor, the model is never called.</td>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/ctx-burn"><img src="assets/v5/ctx.jpg" width="100%" alt="ctx-burn cover: real terminal output of npx ctx-burn showing a turn-0 tax of 35,877 tokens, 17.9% of a 200k window, mostly from MCP servers."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/ctx-burn"><img src="assets/v7/ctx.jpg" width="100%" alt="A burning match lying across the picture, charred for the first 17.9% of its length. 17.9% gone, and you haven't typed a word. 35,877 tokens of a 200k window."></a><br>
 <b><a href="https://github.com/fournarin/ctx-burn">ctx-burn</a></b> · on npm<br>
 <code>npx ctx-burn</code> counts the tokens your coding agent loads before you type: rule files and MCP servers. A GitHub Action fails CI when that grows.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/claymation"><img src="assets/v5/clay.jpg" width="100%" alt="claymation cover: four clay scenes, a breakfast table, a frog on a lily pond, a hot-air balloon by a floating island and the word HELLO in clay letters, each with the one-line prompt that made it."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/claymation"><img src="assets/v7/clay.jpg" width="100%" alt="The word CLAY in thick modelling-clay letters, a frog sitting on the L and a fox curled up in front, above the one-line prompt."></a><br>
 <b><a href="https://github.com/fournarin/claymation">claymation</a></b> · 40+ stars, on npm<br>
 An agent skill that turns one sentence into a clay stop-motion scene, page or small game in three.js.</td>
 <td width="50%" valign="top"><b>Also</b><br><br>
