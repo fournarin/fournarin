@@ -36,13 +36,13 @@ Forecasts when a machine crosses its alarm line, writes the work order only from
 <td width="50%" valign="top"><a href="https://github.com/fournarin/tamra"><img src="assets/v7/tamra.jpg" width="100%" alt="A page of a Thai university regulation with clause 13 highlighted in yellow, under the words: No clause, no answer."></a><br>
 <b><a href="https://github.com/fournarin/tamra">tamra</a></b> · v1.0<br>
 Cited Q&amp;A on Thai university regulations with a small local model. If no passage clears the relevance floor, the model is never called.</td>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/ctx-burn"><img src="assets/v7/ctx.jpg" width="100%" alt="A burning match lying across the picture, charred for the first 17.9% of its length. 17.9% gone, and you haven't typed a word. 35,877 tokens of a 200k window."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/ctx-burn"><img src="assets/v7/ctx-burn.jpg" width="100%" alt="Terminal output of npx ctx-burn: rule files and four MCP servers add up to about 35,877 tokens, 17.9% of a 200k window, before the first prompt."></a><br>
 <b><a href="https://github.com/fournarin/ctx-burn">ctx-burn</a></b> · on npm<br>
 <code>npx ctx-burn</code> counts the tokens your coding agent loads before you type: rule files and MCP servers. A GitHub Action fails CI when that grows.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/fournarin/claymation"><img src="assets/v7/clay.jpg" width="100%" alt="The word CLAY in thick modelling-clay letters, a frog sitting on the L and a fox curled up in front, above the one-line prompt."></a><br>
-<b><a href="https://github.com/fournarin/claymation">claymation</a></b> · 40+ stars, on npm<br>
+<b><a href="https://github.com/fournarin/claymation">claymation</a></b> · <a href="https://fournarin.github.io/claymation/">live demo</a> · 40+ stars, on npm<br>
 An agent skill that turns one sentence into a clay stop-motion scene, page or small game in three.js.</td>
 <td width="50%" valign="top"><b>Also</b><br><br>
 <b><a href="https://github.com/fournarin/n8n-honest-rag">n8n-honest-rag</a></b> · an n8n RAG template that answers "I don't know" when the documents don't cover it.<br><br>
