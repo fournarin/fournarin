@@ -33,15 +33,15 @@ A 3D map of one week of traffic, counted from 60,000 camera pictures. Pick a pla
 Forecasts when a machine crosses its alarm line, writes the work order only from engineer-approved steps, then a CP-SAT planner assigns it. Over 7,800 simulated shifts the planner wasn't worth it at full staffing and was when short-handed.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/tamra"><img src="assets/v7/tamra.jpg" width="100%" alt="A page of a Thai university regulation with clause 13 highlighted in yellow, under the words: No clause, no answer."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/tamra"><img src="assets/v7/tamra-night.jpg" width="100%" alt="A dark page of a Thai university regulation with clause 13 highlighted in yellow, under the words: No clause, no answer."></a><br>
 <b><a href="https://github.com/fournarin/tamra">tamra</a></b> · v1.0<br>
 Cited Q&amp;A on Thai university regulations with a small local model. If no passage clears the relevance floor, the model is never called.</td>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/ctx-burn"><img src="assets/v7/ctx-burn.jpg" width="100%" alt="Terminal output of npx ctx-burn: rule files and four MCP servers add up to about 35,877 tokens, 17.9% of a 200k window, before the first prompt."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/ctx-burn"><img src="assets/v7/ctx-night.jpg" width="100%" alt="Terminal output of npx ctx-burn: rule files and four MCP servers add up to about 35,877 tokens, 17.9% of a 200k window, before the first prompt."></a><br>
 <b><a href="https://github.com/fournarin/ctx-burn">ctx-burn</a></b> · on npm<br>
 <code>npx ctx-burn</code> counts the tokens your coding agent loads before you type: rule files and MCP servers. A GitHub Action fails CI when that grows.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/fournarin/claymation"><img src="assets/v7/clay.jpg" width="100%" alt="The word CLAY in thick modelling-clay letters, a frog sitting on the L and a fox curled up in front, above the one-line prompt."></a><br>
+<td width="50%" valign="top"><a href="https://github.com/fournarin/claymation"><img src="assets/v7/clay-night.jpg" width="100%" alt="The word CLAY in thick modelling-clay letters at night under a warm lamp, a frog sitting on the L and a fox curled up in front, above the one-line prompt."></a><br>
 <b><a href="https://github.com/fournarin/claymation">claymation</a></b> · <a href="https://fournarin.github.io/claymation/">live demo</a> · 40+ stars, on npm<br>
 An agent skill that turns one sentence into a clay stop-motion scene, page or small game in three.js.</td>
 <td width="50%" valign="top"><b>Also</b><br><br>
