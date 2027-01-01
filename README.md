@@ -13,6 +13,8 @@ I'm Narinthon Yangngam, a second-year Computer Engineering and Digital Technolog
 
 ## Work
 
+<img src="assets/v8/neo-chat.jpg" width="100%" alt="Neo Chat: ask the manual, get the page or not found. Answers covered went from 63% to 80% on a 93-question test set, reranking from 5.7 to 1.6 seconds, on one Jetson on the factory LAN. An answer is searched twice, reranked, then checked against the source.">
+
 **Neo Chat** · CPF Group · May to Jul 2026 · sole engineer<br>
 On-premise RAG for factory engineers who ask in Thai or English about English-only manuals and scanned wiring drawings. Hybrid retrieval (bge-m3 + PostgreSQL full-text, RRF, cross-encoder) and an NLI gate that says "not found" instead of guessing, all on one NVIDIA Jetson AGX Orin. Answer coverage went from 63% to 80% on a 93-question test set and reranking from 5.7 s to 1.6 s. In production now. The code belongs to CPF, so it isn't here.
 
@@ -42,9 +44,10 @@ Cited Q&amp;A on Thai university regulations with a small local model. If no pas
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/fournarin/claymation"><img src="assets/v7/clay-night.jpg" width="100%" alt="The word CLAY in thick modelling-clay letters at night under a warm lamp, a frog sitting on the L and a fox curled up in front, above the one-line prompt."></a><br>
-<b><a href="https://github.com/fournarin/claymation">claymation</a></b> · <a href="https://fournarin.github.io/claymation/">live demo</a> · 40+ stars, on npm<br>
-An agent skill that turns one sentence into a clay stop-motion scene, page or small game in three.js.</td>
+<b><a href="https://github.com/fournarin/claymation">claymation</a></b> · <a href="https://fournarin.github.io/claymation/">live demo</a> · <a href="https://github.com/fournarin/claymation/stargazers"><img src="https://img.shields.io/github/stars/fournarin/claymation?style=flat&label=stars&color=555" height="18" alt="GitHub stars"></a><br>
+An open-source clay kit for three.js. Draw something in the browser and it comes alive as stop motion. <a href="https://news.ycombinator.com/item?id=51090336">Number one on Hacker News</a> in December 2026, with about 50 contributors.</td>
 <td width="50%" valign="top"><b>Also</b><br><br>
+<b><a href="https://github.com/fournarin/llm-knobs">llm-knobs</a></b> · interactive lessons on how LLMs run, in English, Thai and Chinese.<br><br>
 <b><a href="https://github.com/fournarin/n8n-honest-rag">n8n-honest-rag</a></b> · an n8n RAG template that answers "I don't know" when the documents don't cover it.<br><br>
 <b><a href="https://github.com/E3-Embed/SmartDeskLight">SmartDeskLight</a></b> · ESP32 desk lamp with closed-loop lux control. I wrote the FreeRTOS gateway firmware and its MQTTS link to a self-hosted EMQX broker.<br><br>
 <b>Awards</b> · Top 25, AI Thailand Hackathon 2024 (NECTEC) · Thailand representative, Thailand-Japan ICT Fair 2024 · POSN Computer Olympiad, Camp 2</td>
