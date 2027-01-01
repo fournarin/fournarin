@@ -13,8 +13,6 @@ I'm Narinthon Yangngam, a second-year Computer Engineering and Digital Technolog
 
 ## Work
 
-<img src="assets/v8/neo-chat.jpg" width="100%" alt="Neo Chat: ask the manual, get the page or not found. Answers covered went from 63% to 80% on a 93-question test set, reranking from 5.7 to 1.6 seconds, on one Jetson on the factory LAN. An answer is searched twice, reranked, then checked against the source.">
-
 **Neo Chat** · CPF Group · May to Jul 2026 · sole engineer<br>
 On-premise RAG for factory engineers who ask in Thai or English about English-only manuals and scanned wiring drawings. Hybrid retrieval (bge-m3 + PostgreSQL full-text, RRF, cross-encoder) and an NLI gate that says "not found" instead of guessing, all on one NVIDIA Jetson AGX Orin. Answer coverage went from 63% to 80% on a 93-question test set and reranking from 5.7 s to 1.6 s. In production now. The code belongs to CPF, so it isn't here.
 
